@@ -3,6 +3,7 @@ Welcome to the watchface_framework wiki! See https://github.com/clach04/watchfac
 ### TODO items
 
   * include timestamps in js logging
-  * simplify js code for config (share dict settings for pebble and phone)
+  * simplify js code for config (share dict settings for pebble and phone) - mostly implemented
   * use image for battery level rather than text
   * add option to invert display on Bluetooth disconnect
+  * Include step count - https://developer.pebble.com/guides/pebble-apps/sensors/health/#subscribing-to-healthservice-events
