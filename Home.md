@@ -4,7 +4,7 @@ Welcome to the watchface_framework wiki! See https://github.com/clach04/watchfac
 
   * Provide BG_IMAGE without needing a GRect()
   * Check default BG color typedef works
-  * Changing time text color does NOT change battery image color until face restart
+  * Changing time text color does NOT change step count color immediately
   * include timestamps in js logging
   * simplify js code for config (share dict settings for pebble and phone) - mostly implemented
   * add option to invert display on Bluetooth disconnect
