@@ -8,6 +8,7 @@ Welcome to the watchface_framework wiki! See https://github.com/clach04/watchfac
   * include timestamps in js logging
   * simplify js code for config (share dict settings for pebble and phone) - mostly implemented
   * add option to invert display on Bluetooth disconnect
+  * Support GUI layout as created in CloudPebble (see UI Editor) https://developer.pebble.com/guides/tools-and-resources/cloudpebble/
   * JS version for Rocky.js http://pebble.github.io/rockyjs/docs/#pebble-api-compatibility for faster dev iterations
       * https://github.com/clach04/rockyjs/tree/watchface_framework
       * https://github.com/clach04/rockyjs/blob/watchface_framework/examples/text/watchface_framework_js.html
