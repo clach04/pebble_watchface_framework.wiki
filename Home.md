@@ -2,6 +2,8 @@ Welcome to the watchface_framework wiki! See https://github.com/clach04/watchfac
 
 ### TODO items
 
+  * Clay support once CloudPebble bug 
+PBL-33672 is resolved (implemented already in https://github.com/clach04/watchface_framework/commits/clay_config_support). Android 3.12 does NOT require internet access with clay
   * Provide BG_IMAGE without needing a GRect()
   * Check default BG color typedef works
   * include timestamps in js logging
