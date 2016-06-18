@@ -2,6 +2,8 @@ Welcome to the watchface_framework wiki! See https://github.com/clach04/watchfac
 
 ### TODO items
 
+  * Use Enamel instead of custom code for config https://github.com/gregoiresage/enamel with Clay
+      * upgrades for previous watchfaces and settings that move to the new auto message keys
   * npm package support/experiment/docs for https://www.npmjs.com/package/pebble-effect-layer?mc_cid=55695a4dd5&mc_eid=4c57b5c5fc via https://github.com/clach04/watchface_Paragade
   * Turn watchface framework into an npm package? Due to macro dependencies this may not be possible (or at least done in an elegant way) the the framework would expects things to be defined in the parent project :(
   * event package support https://www.npmjs.com/package/pebble-events?mc_cid=55695a4dd5&mc_eid=4c57b5c5fc (https://github.com/Katharine/pebble-events)
