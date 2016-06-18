@@ -2,6 +2,7 @@ Welcome to the watchface_framework wiki! See https://github.com/clach04/watchfac
 
 ### TODO items
 
+  * npm package support/experiment/docs for https://www.npmjs.com/package/pebble-effect-layer?mc_cid=55695a4dd5&mc_eid=4c57b5c5fc
   * Clay support once CloudPebble bug 
 PBL-33672 is resolved (implemented already in https://github.com/clach04/watchface_framework/commits/clay_config_support). Android 3.12 does NOT require internet access with clay. Workarounds for PBL-33672:
       * for projects with a single js, go into settings and toggle back to concat and then back to CommonJS-style
