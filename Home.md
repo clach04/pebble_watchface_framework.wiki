@@ -3,7 +3,6 @@ Welcome to the watchface_framework wiki! See https://github.com/clach04/watchfac
 ### TODO items
 
   * npm package support/experiment/docs for https://www.npmjs.com/package/pebble-effect-layer?mc_cid=55695a4dd5&mc_eid=4c57b5c5fc
-  * Clay support via npm package
   * Turn watchface framework into an npm package
   * event package support https://www.npmjs.com/package/pebble-events?mc_cid=55695a4dd5&mc_eid=4c57b5c5fc (https://github.com/Katharine/pebble-events)
   * use 3.13 auto created messages keys MESSAGE_KEY_ instead of manually defined ones
