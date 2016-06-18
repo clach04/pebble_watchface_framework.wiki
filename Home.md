@@ -2,7 +2,7 @@ Welcome to the watchface_framework wiki! See https://github.com/clach04/watchfac
 
 ### TODO items
 
-  * npm package support/experiment/docs for https://www.npmjs.com/package/pebble-effect-layer?mc_cid=55695a4dd5&mc_eid=4c57b5c5fc
+  * npm package support/experiment/docs for https://www.npmjs.com/package/pebble-effect-layer?mc_cid=55695a4dd5&mc_eid=4c57b5c5fc via https://github.com/clach04/watchface_Paragade
   * Turn watchface framework into an npm package
   * event package support https://www.npmjs.com/package/pebble-events?mc_cid=55695a4dd5&mc_eid=4c57b5c5fc (https://github.com/Katharine/pebble-events)
   * Provide BG_IMAGE without needing a GRect()
