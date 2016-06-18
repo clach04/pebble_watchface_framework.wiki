@@ -2,6 +2,7 @@ Welcome to the watchface_framework wiki! See https://github.com/clach04/watchfac
 
 ### TODO items
 
+  * Upgrade support no longer working since moving to auto generated message keys :-( remove and document uninstall/install for upgrade procedure until use Enamel?
   * Use Enamel instead of custom code for config https://github.com/gregoiresage/enamel with Clay
       * upgrades for previous watchfaces and settings that move to the new auto message keys
   * npm package support/experiment/docs for https://www.npmjs.com/package/pebble-effect-layer?mc_cid=55695a4dd5&mc_eid=4c57b5c5fc via https://github.com/clach04/watchface_Paragade
