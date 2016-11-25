@@ -10,6 +10,7 @@ Welcome to the watchface_framework wiki! See https://github.com/clach04/watchfac
   * Check default BG color typedef works
   * include timestamps in js logging
   * simplify js code for config (share dict settings for pebble and phone) - mostly implemented
+  * Show quiet mode status
   * Bluetooth disconnect options
       * add option to invert display on Bluetooth disconnect
       * use a 3rd party BT library
