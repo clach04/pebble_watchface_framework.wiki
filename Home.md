@@ -13,6 +13,7 @@ Welcome to the watchface_framework wiki! See https://github.com/clach04/watchfac
   * Bluetooth disconnect options
       * add option to invert display on Bluetooth disconnect
       * use a 3rd party BT library
+      * no vib when sleeping
       * support PDC/path for BT icon https://www.reddit.com/r/pebbledevelopers/comments/59xcle/svg2pdcpy_conversion_result_looks_different_than/d9ft23n/
   * Support GUI layout as created in CloudPebble (see UI Editor) https://developer.pebble.com/guides/tools-and-resources/cloudpebble/
   * JS version for Rocky.js http://pebble.github.io/rockyjs/docs/#pebble-api-compatibility for faster dev iterations
