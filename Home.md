@@ -5,6 +5,7 @@ Welcome to the watchface_framework wiki! See https://github.com/clach04/watchfac
   * Consider using Enamel instead of custom code for config https://github.com/gregoiresage/enamel with Clay
       * upgrades for previous watchfaces and settings that move to the new auto message keys
   * Turn watchface framework into an npm package? Due to need to create binaries for the package this looks like it won't be possible with macros (would need to be configured with variables only)?
+  * better debug time options via https://www.npmjs.com/package/pebble-time-machine
   * event package support https://www.npmjs.com/package/pebble-events?mc_cid=55695a4dd5&mc_eid=4c57b5c5fc (https://github.com/Katharine/pebble-events)
   * Provide BG_IMAGE without needing a GRect()
   * Check default BG color typedef works
