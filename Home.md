@@ -13,9 +13,9 @@ Welcome to the watchface_framework wiki! See https://github.com/clach04/watchfac
   * Show quiet mode status
   * Bluetooth disconnect options
       * add option to invert display on Bluetooth disconnect
-      * use a 3rd party BT library
+      * use a 3rd party BT library - experiment at https://github.com/clach04/pebble_watchface_framework/tree/package-pebble-bluetooth-icon (prefer built in)
       * add options to allow vibrate during quiet time and/or when sleeping
-      * no vib when time is between user configured times (for Aplite whch does not have quiet time nor sleep detection)
+      * no vib when time is between user configured times (for Aplite which does not have quiet time nor sleep detection)
       * support PDC/path for BT icon https://www.reddit.com/r/pebbledevelopers/comments/59xcle/svg2pdcpy_conversion_result_looks_different_than/d9ft23n/
   * Support GUI layout as created in CloudPebble (see UI Editor) https://developer.pebble.com/guides/tools-and-resources/cloudpebble/
   * JS version for Rocky.js http://pebble.github.io/rockyjs/docs/#pebble-api-compatibility for faster dev iterations
