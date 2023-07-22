@@ -1,5 +1,7 @@
 Welcome to the watchface_framework wiki! See https://github.com/clach04/watchface_framework for docs.
 
+See [Watchfaces](Watchfaces).
+
 ### TODO items
 
   * Consider using Enamel instead of custom code for config https://github.com/gregoiresage/enamel with Clay
